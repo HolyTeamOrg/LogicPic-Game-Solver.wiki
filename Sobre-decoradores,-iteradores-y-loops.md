@@ -9,3 +9,4 @@ Desde Cero, gracias @Sebastiaan Mathôt
 
 # Sobre iteradores y advanced loops
 - https://opensource.com/article/18/3/loop-better-deeper-look-iteration-python
+- https://stackoverflow.com/questions/1630320/what-is-the-pythonic-way-to-detect-the-last-element-in-a-python-for-loop
