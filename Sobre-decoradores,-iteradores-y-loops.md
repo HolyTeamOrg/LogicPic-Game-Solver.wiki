@@ -8,5 +8,6 @@ Desde Cero, gracias @Sebastiaan Mathôt
  - https://medium.com/@happymishra66/lambda-map-and-filter-in-python-4935f248593
 
 # Sobre iteradores y advanced loops
+- Este ha sido muy util :  https://stackoverflow.com/questions/1630320/what-is-the-pythonic-way-to-detect-the-last-element-in-a-python-for-loop
+- https://stackoverflow.com/questions/2429098/how-to-treat-the-last-element-in-list-differently-in-python/2429118
 - https://opensource.com/article/18/3/loop-better-deeper-look-iteration-python
-- https://stackoverflow.com/questions/1630320/what-is-the-pythonic-way-to-detect-the-last-element-in-a-python-for-loop
