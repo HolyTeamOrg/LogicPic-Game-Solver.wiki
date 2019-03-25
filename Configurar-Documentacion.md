@@ -3,3 +3,6 @@ Doxygene
 
 Sphinx
 https://youtu.be/JQ8RQru-Y9Y
+https://youtu.be/qrcj7sVuvUA
+
+Creo que me gusta más en html que genera sphinx, lo que NO sé es si ese tipo de licencia es compatible con el trabajo.
